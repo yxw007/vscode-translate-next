@@ -1,6 +1,23 @@
 # Changelog
 
 
+## v1.13.1
+
+
+
+### 🩹 Fixes
+
+- Issue with having to log in frequently even though the account hasn't expired 
+
+### 🏡 Chore
+
+- Update vscode-textmate dependency 
+- Update dependencies 
+
+### ❤️ Contributors
+
+- Yxw007 ([@yxw007](https://github.com/yxw007))
+
 ## v1.13.0
 
 
