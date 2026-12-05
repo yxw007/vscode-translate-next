@@ -35,7 +35,7 @@ A powerful VSCode translation extension that breaks language barriers and lets y
 
 ## 📋 Requirements
 
-- vscode >= 1.91.0
+- vscode >= 1.146.0
 
 ### ⚙️ Configure Translation Engine
 
