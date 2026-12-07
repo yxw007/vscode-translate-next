@@ -1,7 +1,25 @@
 # Changelog
 
 
+## v1.14.1
+
+
+
+### 🩹 Fixes
+
+- Update comparison link for v1.14.0 in CHANGELOG.md 
+
+### 🏡 Chore
+
+- Update Node version and dependencies 
+
+### ❤️ Contributors
+
+- Yxw007 ([@yxw007](https://github.com/yxw007))
+
 ## v1.14.0
+
+
 
 ### 🩹 Fixes
 
@@ -15,7 +33,10 @@
 
 - Yxw007 ([@yxw007](https://github.com/yxw007))
 
+
 ## v1.13.0
+
+
 
 ### 🚀 Enhancements
 

@@ -1,6 +1,6 @@
 {
   "name": "vscode-translate-next",
-  "version": "1.14.0",
+  "version": "1.14.1",
   "displayName": "%app.displayName%",
   "publisher": "yxw007",
   "author": {
@@ -17,7 +17,7 @@
     "url": "https://github.com/yxw007/vscode-translate-next/issues"
   },
   "engines": {
-    "vscode": "^1.146.0",
+    "vscode": "^1.93.0",
     "node": ">=22.12.0"
   },
   "categories": [
@@ -110,18 +110,12 @@
       "npm lint"
     ]
   },
-  "overrides": {
-    "glob": "^15.0.0",
-    "minimatch": "^11.0.10",
-    "serialize-javascript": "^7.1.5",
-    "diff": "^8.0.3"
-  },
   "devDependencies": {
     "@commitlint/config-conventional": "^21.3.0",
     "@types/marked": "^6.0.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "~26.6.11",
-    "@types/vscode": "^1.146.0",
+    "@types/vscode": "^1.93.0",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
     "@vscode/test-cli": "^0.0.15",
@@ -137,10 +131,10 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
     "npm-run-all": "^4.1.5",
-    "@typescript/native": "npm:typescript@^7.0.2",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
+    "typescript": "^6.0.3"
   },
   "dependencies": {
+    "@amplitude/analytics-core": "^2.65.0",
     "@amplitude/analytics-node": "^1.6.0",
     "@yxw007/translate": "^1.0.1",
     "dayjs": "^1.11.23",
