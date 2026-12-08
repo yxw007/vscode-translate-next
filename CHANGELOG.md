@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v1.14.2
+
+
+
+### 🩹 Fixes
+
+- Close hover tooltip after replacing translation in select command 
+
+### ❤️ Contributors
+
+- Yxw007 ([@yxw007](https://github.com/yxw007))
+
 ## v1.14.1
 
 
